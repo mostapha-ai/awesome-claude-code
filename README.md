@@ -107,6 +107,7 @@ MCP (Model Context Protocol) servers extend Claude Code with external tools and 
 - [GitHub MCP](https://github.com/anthropics/anthropic-quickstarts/tree/main/mcp-servers/github) - Extended GitHub operations beyond the CLI.
 - [Linear MCP](https://github.com/anthropics/anthropic-quickstarts/tree/main/mcp-servers/linear) - Issue tracking integration.
 - [Sentry MCP](https://github.com/anthropics/anthropic-quickstarts/tree/main/mcp-servers/sentry) - Error monitoring integration.
+- [Xquik MCP](https://docs.xquik.com/mcp/overview) - X/Twitter search, profiles, media, trends, and publishing through Claude Code.
 
 ### Design & Media
 
