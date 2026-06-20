@@ -14,6 +14,7 @@ Claude Code is a command-line tool, desktop app, and IDE extension that lets Cla
 - [MCP Servers](#mcp-servers)
 - [CLAUDE.md Templates](#claudemd-templates)
 - [Hooks](#hooks)
+- [Workflow Tools](#workflow-tools)
 - [Tips & Workflows](#tips--workflows)
 - [CLI Tricks](#cli-tricks)
 - [Configuration](#configuration)
@@ -199,6 +200,10 @@ Hooks run shell commands automatically when Claude performs specific actions.
 - Notify Slack when a PR is created
 - Auto-format with Prettier on save
 - Block commits to main branch
+
+## Workflow Tools
+
+- [ax](https://github.com/Necmttn/ax) - Local telemetry graph for Claude Code.
 
 ## Tips & Workflows
 
