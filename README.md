@@ -107,6 +107,7 @@ MCP (Model Context Protocol) servers extend Claude Code with external tools and 
 - [GitHub MCP](https://github.com/anthropics/anthropic-quickstarts/tree/main/mcp-servers/github) - Extended GitHub operations beyond the CLI.
 - [Linear MCP](https://github.com/anthropics/anthropic-quickstarts/tree/main/mcp-servers/linear) - Issue tracking integration.
 - [Sentry MCP](https://github.com/anthropics/anthropic-quickstarts/tree/main/mcp-servers/sentry) - Error monitoring integration.
+- [Statsnet MCP](https://github.com/usenetstate/statsnet-mcp) - Background check any company in the world: registration, executives, courts and finances. Remote: `https://statsnet.co/mcp` · Registry: `io.github.usenetstate/statsnet`
 
 ### Design & Media
 
