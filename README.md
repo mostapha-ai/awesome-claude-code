@@ -298,6 +298,7 @@ claude --system-prompt "You are a senior Go developer"
 - [Creating Custom Skills](https://docs.anthropic.com/en/docs/claude-code/skills) - Write your own reusable skills.
 - [Configuring MCP Servers](https://docs.anthropic.com/en/docs/claude-code/mcp-servers) - Add external tools.
 - [Claude Code Hooks Guide](https://docs.anthropic.com/en/docs/claude-code/hooks) - Automate with hooks.
+- [Questerm](https://questerm.com) - Free browser game for practicing Claude Code in a simulated terminal.
 
 ## Videos
 
